@@ -17,6 +17,7 @@ class Stopwatch(HorizontalGroup):
 class StopwatchApp(App):
     """A Textual app to mangage stopwatches"""
 
+    CSS_PATH = "stopwatch.tcss"
     BINDINGS = [("d", "toggle_dark", "Toggle dark mode")]
 
     def compose(self) -> ComposeResult:
